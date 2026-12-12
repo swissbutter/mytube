@@ -1,0 +1,13 @@
+[package]
+name = "mytube"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+eframe = { version = "0.32.3", default-features = false, features = ["default_fonts", "glow", "wayland", "x11"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+url = "2"
+image = { version = "0.25", default-features = false, features = ["jpeg"] }
+icu_normalizer = { version = "2", default-features = false, features = ["compiled_data"] }
+zbus = "5.19"
